@@ -6,7 +6,7 @@ import pytest
 import mini.runner as runner
 from mini.task_config import load_task_config
 
-ROOT = Path(__file__).parent.parent
+ROOT = Path(__file__).parent.parent.parent
 CONFIG_DIR = ROOT / "tasks/schemas/missed_opt/configs"
 EXAMPLE = ROOT / "tasks/schemas/missed_opt/example_input.json"
 

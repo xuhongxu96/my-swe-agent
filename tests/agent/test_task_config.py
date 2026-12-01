@@ -4,7 +4,7 @@ import pytest
 
 from mini.task_config import TaskConfig, ToolSpec, load_task_config
 
-CONFIG_DIR = Path(__file__).parent.parent / "tasks/schemas/missed_opt/configs"
+CONFIG_DIR = Path(__file__).parent.parent.parent / "tasks/schemas/missed_opt/configs"
 
 VALID = """\
 name: demo

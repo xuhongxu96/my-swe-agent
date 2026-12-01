@@ -11,7 +11,7 @@ from msaorch.config import (
     load_config,
 )
 
-FIXTURES = Path(__file__).parent / "fixtures"
+FIXTURES = Path(__file__).parent / "fixtures" / "config"
 
 
 # ----------- Valid configs ----------- #
