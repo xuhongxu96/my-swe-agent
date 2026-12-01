@@ -35,6 +35,11 @@ exclude-dependencies = [
     "pyarrow"
 ]
 
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# importlib mode lets tests/agent and tests/benchmark have files with the same name
+addopts = ["--import-mode=importlib"]
+
 [tool.ruff.lint]
 select = ["E", "F", "I", "B"]
 # Config validation raises ValueError by design; tests and callers depend on it.
